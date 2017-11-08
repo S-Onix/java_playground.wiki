@@ -1,5 +1,3 @@
-## Welcome to the java_playground wiki!
-
 자바 복습 및 정리
 
 1. github 연동 
