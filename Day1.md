@@ -23,7 +23,7 @@ github에 존재하는 저장소와 eclipse 내에 있는 저장소를 동기화
 project 우클릭 -> Team -> shared project -> [use or -- ] 메뉴 선택
  -> create Repository -> finish
 
-### eclipse 내에 로컬 저장소에 저장
+### PC 로컬 저장소에 저장
 1. project 우클릭 -> Team -> add to index
 2. project 우클릭 -> Team -> commit
 
